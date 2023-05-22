@@ -20,7 +20,7 @@ Die Sitzung ist der wichtigste Bestandteil des Bestellsystems. Eine Sitzung ist 
 ## Bestellungen
 Nachdem wir jetzt einen Tisch haben wo eine aktive Sitzung besteht, wollen die Kunden etwas bestellen. Eine Bestellung kapselt nicht nur ein Produkt sondern auch Metainformationen (Notizen, Extras) und den Zustand der Bestellung. 
 
-## Produkt, Zutat, Variation
+## Produkt
 Eine Bestellung kapselt immer ein einziges Produkt. Zur bessern Übersichtlichkeit werden gleiche Produkte automatisch gruppiert. Ein Produkt kann vier verschiedene Arten annehmen.
 
 ### Einfaches Produkt
