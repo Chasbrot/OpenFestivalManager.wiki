@@ -10,5 +10,8 @@ I do this as a side project/hobby, have limited time, programming is very teadeo
 ## I have a problem/bug/idea
 Please open a github issue. I am happy for feedback.
 
+## ... but rewrite it in X language or framework!
+No
+
 ## I want to support the project
 Please open a github issue and I am happy to talk about it.
