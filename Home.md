@@ -13,7 +13,8 @@ Auf einem Fest dreht sich alles um den Tisch. Er ist zentraler Bestandteil. Jede
 
 <br>
 Example: <br>
-![Example: Tables and Groups](https://github.com/Chasbrot/OpenFestivalManager/blob/adc810087e7ca7ada963a0a9cd6e1839aaef4d0e/Example_Tables.png)
+![Example Tables and Groups](blob:https://github.com/40feb077-5425-4747-8fa5-cada22dfc0fe)
+idk why this picture doesn't work
 
 ## Sessions
 
