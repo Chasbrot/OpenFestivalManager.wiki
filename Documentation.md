@@ -1,18 +1,23 @@
-This is the Documentation. The Webserver serves two different destinations, one for the user with HTML sites and one with REST endpoints.
-
+# Overview
+This is the Documentation.
 ## Database diagram
 ![Databas Diagram](https://github.com/Chasbrot/OpenFestivalManager/blob/main/Database_Diagarm.png)
 ## Architecture
 ![System architecture](https://github.com/Chasbrot/OpenFestivalManager/blob/main/Architecture.PNG)
 
-## WebApp
 
+# WebApp
+The webapp is available over the normal URL. 
+* / provides the main entrypoint for users from which they navigate to all sites. 
+* /admin provides the admin UI
+* /personal provides the main service personal ui
+* /station provides all station service
 
-## REST API
+# REST API
 
 The REST API is hosted under /rest with the following grouped Endpoints available:
 
-### WebApp Endpoints:
+## WebApp Endpoints:
 * station
 * tablegroup
 * table
@@ -27,6 +32,8 @@ The REST API is hosted under /rest with the following grouped Endpoints availabl
 * account
 * billing
 
-### Management Endpoints:
+## Management Endpoints:
 * system
 * statistics
+
+For detailed request requirements please refer to the source code.
