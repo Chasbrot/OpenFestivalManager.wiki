@@ -74,3 +74,4 @@ Move all UI to client-side rendering with REST-based communication to the servic
 - :heavy_check_mark: Product Variations -> Wine (Red or White)
 - :x: PDF-Generator -> Generate PDF with stats per day or for all days incl. sold products, general load, details per station
 - :x: DHCP-Server -> All-in-one with DNS for resolving the domain in unconfigurable networks
+- :x: Full security audit
