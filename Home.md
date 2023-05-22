@@ -12,7 +12,7 @@ Auf einem Fest dreht sich alles um den Tisch. Er ist zentraler Bestandteil. Jede
 ## Sitzungen
 Die Sitzung ist der wichtigste Bestandteil des Bestellsystems. Eine Sitzung ist die abstrakte Darstellung von einer Gruppe Kunden die kommen, bestellen, essen, zahlen und gehen. All diese Punkte werden durch die Sitzung abgebildet. Auf einem Tisch kann immer nur eine Sitzung aktiv sein. In Ihr werden alle Informationen gebündelt und verwaltet. Erst wenn alle Bestellungen abgeschlossen und bezahlt wurden, kann eine Sitzung geschlossen werden. Sitzungen sind lose an eine Tisch gebunden und können daher anderen Tischen zugewiesen werden oder auch miteinander kombiniert werden.
 
-## Bestellungen, Zustände und der Lebenszyklus
+## Bestellungen
 Nachdem wir jetzt einen Tisch haben wo eine aktive Sitzung besteht, wollen die Kunden etwas bestellen. Eine Bestellung kapselt nicht nur ein Produkt sondern auch Metainformationen (Notizen, Extras) und den Zustand der Bestellung. 
 
 ## Produkt, Zutat, Variation
@@ -32,19 +32,50 @@ Beispiel:
 Einige Produkte gibt es in verschiedenen Optionen, die der Kunde wählen kann, aber nicht für die Zubereitung relevant sind. Diese werden über Variationen dargestellt. Eine Variation ist dabei ein Zweig eines "Hauptproduktes" und wird über einen Zusatz ausgedrückt. Es kann einen anderen Preis haben, standardmäßig jedoch den selben. Dabei ist das Hauptprodukt nicht bestellbar.
 Beispiel:
 - Bier    3€
-  - 0.3l  2.5€   -> Bier, 0.3l 2.5€
-  - 0.5l         -> Bier, 0.5l 3€
+  - 0.3l  2.5€&nbsp;&nbsp;&nbsp;-> Bier, 0.3l 2.5€
+  - 0.5l       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -> Bier, 0.5l 3€
 - Wein    4€
-  - ¼ weiß-> Wein, ¼ weiß
-  - ⅛ weiß 3€      -> Wein, ⅛ weiß  3€
-  - ¼ rot          -> Wein, ¼ rot
-  - ⅛ rot 3€       -> Wein, ⅛ rot  3€      
+  - ¼ weiß &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Wein, ¼ weiß
+  - ⅛ weiß 3€    &nbsp; -> Wein, ⅛ weiß  3€
+  - ¼ rot     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     -> Wein, ¼ rot
+  - ⅛ rot 3€    &nbsp;&nbsp;&nbsp;&nbsp;   -> Wein, ⅛ rot  3€   
 
-## Stations
+### Kategorien
+Produkte können in Kategorien zusammengefasst werden. Dadurch werden sie in der Oberfläche Baumartig dargestellt und können von den Kellnern schneller gefunden werden. Alle Produkte ohne Kategorie werden automatisch Extras zugeordnet. Produkten können auch Prioritäten zugeordnet werden. Dadurch wird die normale Reihenfolge überschrieben, damit wichtige Produkte als erstes ganz oben stehen. <br>
+Beispiel:
+- Getränke
+  - Anti
+  - Alkohol
+  - Kaffee
+- Vorspeisen
+  - Kalt
+  - Warm
+  - Salate
+- Grill
+- Extras
+
+### Produktsperren
+Ein Produkt kann während dem Betrieb aus verschiedenen Gründen gesperrt werden. Dadurch ist es für die Kellner entweder nicht bestellbar mit Warnhinweis (temporär nicht verfügbar/ nicht mehr verfügbar) oder verschwindet aus der Liste.
+
+## Zustände und der Lebenszyklus
+Sitzungen und Produkte haben immer einen Zustand und durchwandern einen Lebenszyklus während ihrer Existenz, sie immer nur nach vorne wandern und niemals zurück, dabei können sie jedoch Zustände überspringen. Bestellungen können zusätzlich jederzeit storniert werden.
+
+Sitzungen:<br>
+Erstellt -> Geschlossen
+
+Bestellungen:
+Erstellt --> In Zubereitung --> In Auslieferung --> Abgeschlossen
+
+## Stationen
+Eine Station ist ein Ort wo ein Produkt hergestellt oder für Kellner bereitgestellt wird. Dabei wird jedem Produkt zugewiesen ob es von einem Kellner abgeholt werden muss oder direkt von der Station der Abschluss der Bestellung erfolgt (Auslieferung durch Helfer/ Abholung des Kunden).
+<br>
+Beispiele: Schank, Küche, Grillstand, Pizza etc.
 
 # Administration
+Über eine eigene Administratoroberfläche wird das System verwaltet. Auf der Startseite ist ein Dashbord mit aktuellen Daten (WIP). 
 
 ## Users
+Das System verwa
 
 ## Statistics
 
