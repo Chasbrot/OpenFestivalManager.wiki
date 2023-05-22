@@ -13,6 +13,14 @@ Here I try to help you get started.
 
 ## Stations
 
-## Administration
+# Administration
+
+## Users
+
+## Statistics
+
+## Detailed Views
+
+## Alerts (WIP)
 
 
