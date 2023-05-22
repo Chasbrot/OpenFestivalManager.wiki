@@ -1,4 +1,4 @@
-# Willkommen im OpenFestivalManager wiki!
+# Willkommen im OpenFestivalManager Wiki!
 Hier versuche den Einstieg zu erleichtern. Ich weiß, dass ich nicht zeichnen kann, aber ich hoffe, man versteht, worum es geht.
 
 ## Warum das ganze?
