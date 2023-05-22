@@ -1,6 +1,11 @@
 # Willkommen im OpenFestivalManager wiki!
 Hier versuche den Einstieg zu erleichtern. Ich weiß, dass ich nicht zeichnen kann, aber ich hoffe, man versteht, worum es geht.
 
+## Warum das ganze?
+Wer kennt es nicht, man organisiert ein Fest, plant Helfer, Kellner und so weiter und dann plötzlich: Samstag, ein warmer Abend, richtig tolles Wetter und die Leute rennen einen nieder. Die Kellner kommen mit dem aufnehmen der Bestellungen nicht mehr hinterher, die Stände können die Flut nicht mehr organisieren, Bestellung gehen verloren, verspäten sich und die Leute werden unruhig. Die Kunden fragen die Kellner wie lange es noch dauert und erzeugen noch mehr Last. Damit beginnt die Abwärtsspirale. Die Kellner werden durch die enorm viele Arbeit schneller müde und irgendwann lässt auch die Konzentration und Geduld bei allen nach. Am Ende schafft man es dann doch irgendwie, aber alle sind müde, angefressen und keiner hat einen Überblick was da die letzten 4h eigentlich alles passiert ist. <br><br>
+Damit soll endlich Schluss sein. Digitalisierung für alle! Schluss mit den verlorenen Bestellungen, dem unnötigen Abklappern aller Stationen zum Aufgeben der Bestellungen, Schluss mit dem Papierkrieg und der Zettelwirtschaft.
+
+
 # Das System erklärt
 In den nachfolgenden Absätzen erkläre ich wie das System funktioniert.
 
