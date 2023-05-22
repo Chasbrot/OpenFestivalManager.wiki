@@ -74,13 +74,26 @@ Beispiele: Schank, Küche, Grillstand, Pizza etc.
 # Administration
 Über eine eigene Administratoroberfläche wird das System verwaltet. Auf der Startseite ist ein Dashbord mit aktuellen Daten (WIP). 
 
-## Users
-Das System verwa
+## Benutzer
+Das System verwaltet drei verschiedene Benutzergruppen. Administratoren mit Vollzugriff, Kellner mit Zugriff auf das Bestellsystem und Stationsbenutzer. Mit einem Stationsbenutzer kann man sich nur bei einer Station anmelden. Dabei haben nur Administratoren einen kennwortgeschützten Zugang (ich weiß, Schande über mich) aber mit gutem Grund: Im aktuellen Zustand kann es unter Umständen zu Fehlern kommen die die Sitzung eines Kellners beenden, dadurch ist der Login einfacher.
 
-## Statistics
+## Statistiken
+Das System erstellt automatisch detaillierte Statistiken über die Auslastung der Stationen und der Menge der verkauften Produkte.
 
-## Detailed Views
+## Detailansicht
+Hier können einzelne Sitzungen und Bestellungen genauer angeschaut werden, für den Fall von Fehlern.
 
-## Alerts (WIP)
+## Stammdaten
+Hier werden die Stammdaten des Systems verwaltet. Nach der ersten Sitzung auf einem Tisch werden dieser und die zugewiesene Gruppe vor dem Löschen gesperrt. Nach der ersten Bestellung das Produkt und verwendete Zutaten/Variationen. Einzig Kategorien können immer gelöscht werden.
 
+## Alarme (WIP)
+Es gibt die Möglichkeit das Stationen oder das System Alarme aussendet. Diese werden entweder an die Stationsverantwortlichen, das öffentliche Dashboard oder die Kellner gesendet.
+Beispiele: <br>
+- Drohende Überlastung einer Station
+- Station schließt/öffnet
+- Dringend Helfer benötigt
+- etc.
+
+## Öffentliche Dashboard
+Es gibt die Möglichkeit ein öffentliches Dashboard anzuzeigen. Es werden die aktuelle Auslastung sowie evtl. Alarme angezeigt.
 
