@@ -5,20 +5,20 @@ Move all UI to client-side rendering with REST-based communication to the servic
 - :heavy_check_mark: Personal
   - :heavy_check_mark: Login
   - :heavy_check_mark: Overview
-- :arrows_counterclockwise: Session
+- :heavy_check_mark: Session
   - :heavy_check_mark: New
   - :heavy_check_mark: Move
-  - :arrows_counterclockwise: Overview (Ordering Page)
-  - :arrows_counterclockwise: Bill (Billing Page)
+  - :heavy_check_mark: Overview (Ordering Page)
+  - :heavy_check_mark: Bill (Billing Page)
   - :heavy_check_mark: Bills (Overview of all Bills)
   - :heavy_check_mark: Order details
 - :heavy_check_mark: Station
   - :heavy_check_mark: Login
   - :heavy_check_mark: Overview (Main Page)
-- :arrows_counterclockwise: Admin
+- :heavy_check_mark: Admin
   - :heavy_check_mark: Login
   - :arrows_counterclockwise: Overview (Dashboard)
-  - :arrows_counterclockwise: Statistics
+  - :heavy_check_mark: Statistics
   - :heavy_check_mark: Data Insight
   - :x: Data Source
   - :heavy_check_mark: Configuration
@@ -57,7 +57,7 @@ Move all UI to client-side rendering with REST-based communication to the servic
   - :heavy_check_mark: Add
   - :heavy_check_mark: Remove
   - :x: Modify
-- :arrows_counterclockwise: Insight to orders by personal and detailed info for a order
+- :heavy_check_mark: Insight to orders by personal and detailed info for a order
 - :x: DB config is read from file and editable via ui (IP,Port,User and PW)
 
 ### Personal UI
