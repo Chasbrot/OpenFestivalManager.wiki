@@ -67,7 +67,7 @@ Move all UI to client-side rendering with REST-based communication to the servic
 - :x: Close all open orders by type button e.g. close 5 drinks at once instead of 5times one
 
 ### New Features
-- :x: Product States -> hidden, disabled, etc.
+- :heavy_check_mark: Product States -> hidden, disabled, etc.
 - :heavy_check_mark: More order states
 - :heavy_check_mark: Package-to-Executable -> .exe
 - :heavy_check_mark: Group by Product Categories for Personal -> (Alk, Anti, Grill, Kitchen)
