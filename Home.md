@@ -79,6 +79,9 @@ Beispiele: Schank, Küche, Grillstand, Pizza etc.
 # Administration
 Über eine eigene Administratoroberfläche wird das System verwaltet. Auf der Startseite ist ein Dashbord mit aktuellen Daten (WIP). 
 
+## Default Login
+Solange kein Benutzer mit Administratorrolle erstellt worden ist, ist der Standardlogin admin:admin aktiv. Nach der ersten Anmeldung sofort ändern!
+
 ## Benutzer
 Das System verwaltet drei verschiedene Benutzergruppen. Administratoren mit Vollzugriff, Kellner mit Zugriff auf das Bestellsystem und Stationsbenutzer. Mit einem Stationsbenutzer kann man sich nur bei einer Station anmelden. Dabei haben nur Administratoren einen kennwortgeschützten Zugang (ich weiß, Schande über mich) aber mit gutem Grund: Im aktuellen Zustand kann es unter Umständen zu Fehlern kommen die die Sitzung eines Kellners beenden, dadurch ist der Login einfacher.
 
