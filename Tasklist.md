@@ -29,13 +29,12 @@ Move all UI to client-side rendering with REST-based communication to the servic
 - :heavy_check_mark: Save who cancled an order
 - :heavy_check_mark: Order states tied to station
 - :heavy_check_mark: Update all UI to Bootstrap 5
-- :arrows_counterclockwise: Move all requests to Ajax and REST
+- :heavy_check_mark: Move all requests to Ajax and REST
 - :x: Optional: DB Optimizations and DB side caching
 - :arrows_counterclockwise: Error Messages everywhere
-  - :x: Admin UI
-  - :x: Personal UI
+  - :heavy_check_mark: Admin UI
+  - :heavy_check_mark: Personal UI
   - :x: Station UI
-  - :x: Table UI
 - :heavy_check_mark: Backend Refactoring -> move to English
 - :heavy_check_mark: Fix: Notification for recieved order
 - :heavy_check_mark: Versioning
@@ -52,7 +51,7 @@ Move all UI to client-side rendering with REST-based communication to the servic
 - :arrows_counterclockwise: All source data (Stammdaten, in german) is editable via UI
   - :heavy_check_mark: Add
   - :heavy_check_mark: Remove
-  - :x: Modify
+  - :arrows_counterclockwise: Modify
 - :heavy_check_mark: Insight to orders by personal and detailed info for a order
 
 ### Personal UI
