@@ -41,8 +41,6 @@ Move all UI to client-side rendering with REST-based communication to the servic
 - :heavy_check_mark: Fix: Notification for recieved order
 - :heavy_check_mark: Versioning
 - :heavy_check_mark: Payment system overhaul -> generate real bills inside the DB
-- :x: DB checks for consistancy
-- :x: Fix DB tools
 - :heavy_check_mark: Consistant express validation
   - :heavy_check_mark: Admin UI
   - :heavy_check_mark: Personal UI
@@ -52,13 +50,11 @@ Move all UI to client-side rendering with REST-based communication to the servic
 - :x: Multi-language support (english/german)
 
 ### Admin UI
-- :x: Show state of the modules (DHCP, DNS, DB)
 - :arrows_counterclockwise: All source data (Stammdaten, in german) is editable via UI
   - :heavy_check_mark: Add
   - :heavy_check_mark: Remove
   - :x: Modify
 - :heavy_check_mark: Insight to orders by personal and detailed info for a order
-- :x: DB config is read from file and editable via ui (IP,Port,User and PW)
 
 ### Personal UI
 - :heavy_check_mark: Show details of an order
