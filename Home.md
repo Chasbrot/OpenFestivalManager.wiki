@@ -1,5 +1,4 @@
 # Willkommen im OpenFestivalManager Wiki!
-Hier versuche den Einstieg zu erleichtern. Ich weiß, dass ich nicht zeichnen kann, aber ich hoffe, man versteht, worum es geht.
 
 ## Warum das ganze?
 Wer kennt es nicht, man organisiert ein Fest, plant Helfer, Kellner und so weiter und dann plötzlich: Samstag, ein warmer Abend, richtig tolles Wetter und die Leute rennen einen nieder. Die Kellner kommen mit dem aufnehmen der Bestellungen nicht mehr hinterher, die Stände können die Flut nicht mehr organisieren, Bestellung gehen verloren, verspäten sich und die Leute werden unruhig. Die Kunden fragen die Kellner wie lange es noch dauert und erzeugen noch mehr Last. Damit beginnt die Abwärtsspirale. Die Kellner werden durch die enorm viele Arbeit schneller müde und irgendwann lässt auch die Konzentration und Geduld bei allen nach. Am Ende schafft man es dann doch irgendwie, aber alle sind müde, angefressen und keiner hat einen Überblick was da die letzten 4h eigentlich alles passiert ist. <br><br>
@@ -75,6 +74,22 @@ Erstellt --> In Zubereitung --> In Auslieferung --> Abgeschlossen
 Eine Station ist ein Ort wo ein Produkt hergestellt oder für Kellner bereitgestellt wird. Dabei wird jedem Produkt zugewiesen ob es von einem Kellner abgeholt werden muss oder direkt von der Station der Abschluss der Bestellung erfolgt (Auslieferung durch Helfer/ Abholung des Kunden).
 <br>
 Beispiele: Schank, Küche, Grillstand, Pizza etc.
+
+### To-Go
+Das System kann nicht "To-Go" Speisen zum Mitnehmen als solche registrieren. Am Besten es wird per Notiz der Station mitgeteilt.
+
+### Bestellen bei einer Station 
+Manchmal möchten Kunden etwas direkt bei einer Station kaufen oder bestellen. Eine Station kann nur Bestellungen abarbeiten. Wenn dieser Fall gewünscht ist, sollte dieser Workaround genutzt werden.
+
+1. Einen Kellner mit dem Namen der Station anlegen
+2. Eine Tischgruppe mit dem Namen "Station" erstellen, nachdem alle anderen Tischgruppen erstellt wurden
+3. Für jede Station einen Tisch mit dem Namen der Station in dieser Tischgruppe erstellen
+4. Im Browser der Station ein zweites Tab öffnen und sich als dieser Kellner anmelden und den passenden Tisch auswählen
+5. Bestellungen, welche direkt gezahlt werden, können über den Tisch der Station verarbeitet werden
+6. Falls ein Kunde die Bestellung auf seinen Tisch wünscht, dann normal wie ein Kellner vorgegangen werden
+7. Nach Schluss wird die Sitzung beendet und aus beiden Oberflächen abgemeldet
+
+Jetzt werden alle Bestellungen ordentlich verarbeitet und werden auch korrekt in der Statistik ausgewertet.
 
 # Administration
 Über eine eigene Administratoroberfläche wird das System verwaltet. Auf der Startseite ist ein Dashbord mit aktuellen Daten (WIP). 
