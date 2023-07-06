@@ -20,7 +20,6 @@ Move all UI to client-side rendering with REST-based communication to the servic
   - :arrows_counterclockwise: Overview (Dashboard)
   - :heavy_check_mark: Statistics
   - :heavy_check_mark: Data Insight
-  - :x: Data Source
   - :heavy_check_mark: Configuration
 
 ## ToDo Improvements
