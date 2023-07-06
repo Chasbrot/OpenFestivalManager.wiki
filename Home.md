@@ -109,6 +109,9 @@ Hier können einzelne Sitzungen und Bestellungen genauer angeschaut werden, für
 ## Stammdaten
 Hier werden die Stammdaten des Systems verwaltet. Nach der ersten Sitzung auf einem Tisch werden dieser und die zugewiesene Gruppe vor dem Löschen gesperrt. Nach der ersten Bestellung das Produkt und verwendete Zutaten/Variationen. Einzig Kategorien können immer gelöscht werden.
 
+### Aktualisieren der Stammdaten im Betrieb / Test
+Während des Testens sollte der Server mit dem Parameter --dev gestartet werden. Dadurch sind alle Cache Funktionen deaktiviert und Änderungen werden sofort angezeigt. Im laufenden Betrieb (ohne --dev) dauert es standardmäßig ca. 5min bis alle Änderungen an alle ausgeliefert wurden, da die Daten auf den Geräten für mehr Geschwindigkeit zwischengespeichert werden.
+
 ## Alarme (WIP)
 Es gibt die Möglichkeit das Stationen oder das System Alarme aussendet. Diese werden entweder an die Stationsverantwortlichen, das öffentliche Dashboard oder die Kellner gesendet.
 Beispiele: <br>
@@ -119,4 +122,7 @@ Beispiele: <br>
 
 ## Öffentliche Dashboard
 Es gibt die Möglichkeit ein öffentliches Dashboard anzuzeigen. Es werden die aktuelle Auslastung sowie evtl. Alarme angezeigt.
+
+## Datenbank
+Die Datenbank wird als SQLite Datenbankdatei bereitgestellt. Alle Informationen sind darin enthalten. Es wird empfohlen vor dem Start und nach jedem Tag eine Sicherungskopie anzulegen. Wird die Datenbankdatei gelöscht oder beschädigt sind alle Informationen verloren.
 
