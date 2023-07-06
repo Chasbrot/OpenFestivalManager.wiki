@@ -7,7 +7,7 @@
 4. Die Startseite ist auf allen Geräten erreichbar
 
 # Erster Start
-Für den ersten Start und die Konfiguration wird empfohlen mit dem Parameter --dev zu starten, weil die Caches deaktiviert werden.
+Für den ersten Start und die Konfiguration wird empfohlen mit dem Parameter --dev zu starten, weil dann die Caches deaktiviert werden.
 ## Anmelden als Admin
 Das Standardpasswort ist admin:admin, nach dem Anmelden sollte unter "Konfiguration->Benutzer" ein neuer Benutzer mit der Adminrolle angelegt werden. Danach abmelden und als der neue Admin anmelden.
 
@@ -29,6 +29,7 @@ Unter "Stammdaten -> Produkte" können jetzt Produkte angelegt werden. Als Minim
 
 Für kompliziertere Produktarten bitte in der Dokumentation zur Erklärung nachschlagen.
 
+# Erster Test
 ## Anmelden als Kellner
 Jetzt kann man sich als Kellner anmelden, eine neue Sitzung auf einem Tisch erstellen und das Produkt bestellen. In der Stationsoberfläche sollte es kurz darauf aufscheinen.
 
